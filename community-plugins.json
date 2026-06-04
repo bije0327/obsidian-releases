@@ -31092,5 +31092,12 @@
     "author": "lyxdream",
     "description": "This plugin has not been manually reviewed by Obsidian staff. 粘贴抖音分享链接，调用本地后端提取文案与媒体并写入 Vault。需配合后端项目，具体请看README文件。",
     "repo": "lyxdream/obsidian-douyin-capture"
+  },
+  {
+    "id": "stacktube",
+    "name": "StackTube",
+    "author": "unstackd",
+    "description": "Sync your StackTube YouTube knowledge notes into your vault.",
+    "repo": "bije0327/obsidian-stacktube"
   }
 ]
